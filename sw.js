@@ -1,5 +1,5 @@
 // Scope the cache to this app on GitHub Pages. Never cache API traffic.
-const ROOT=self.registration.scope, PREFIX='mindmap-v4@'+ROOT+'@',CACHE=PREFIX+'4.0.0', HOME=new URL('index.html',ROOT).href;
+const ROOT=self.registration.scope, PREFIX='mindmap-v4@'+ROOT+'@',CACHE=PREFIX+'4.1.0', HOME=new URL('index.html',ROOT).href;
 const assets=['index.html','manifest.json','icon.png'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(CACHE);
